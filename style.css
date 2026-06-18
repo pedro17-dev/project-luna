@@ -1,0 +1,162 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Georgia, serif;
+}
+
+body{
+    min-height:100vh;
+    background:url('assets/banner.png');
+    position:relative;
+}
+
+/* CONTAINER */
+
+.container{
+    width:100%;
+    max-width:1200px;
+    margin:auto;
+    padding-top:200px;
+    padding-left:20px;
+    padding-right:20px;
+    padding-bottom:40px;
+}
+
+/* TÍTULO */
+
+h1{
+    font-size:clamp(2.8rem, 8vw, 5rem);
+    margin-bottom:25px;
+    color:#810000;
+    text-shadow:0 0 15px #300b0b;
+    text-align:center;
+    line-height:1.1;
+}
+
+/* GALERIA */
+
+.galeria{
+    display:flex;
+    gap:25px;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.galeria img{
+    width:220px;
+    height:280px;
+    object-fit:cover;
+    border:2px solid #ff4f81;
+    border-radius:15px;
+    transition:0.3s;
+    box-shadow:0 0 15px rgba(255,79,129,.4);
+}
+
+.galeria img:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 25px rgba(255,79,129,.8);
+}
+
+/* MENSAGEM */
+
+.mensagem{
+    margin-top:30px;
+    padding:25px;
+    font-size:1.2rem;
+    line-height:1.8;
+    color: white;
+    background-color:rgba(0,0,0,.85);
+    border-radius:20px;
+    border:1px solid #810000;
+    box-shadow:0 0 15px rgba(129,0,0,.4);
+}
+
+/* BUTTON */
+
+.botao-container{
+    width:100%;
+    display:flex;
+    justify-content:center;
+    margin-top:20px;
+    margin-bottom:20px;
+}
+
+#playBtn{
+    padding:15px 30px;
+    background:#810000;
+    color:#fff;
+    border:1px solid #ff4f81;
+    border-radius:50px;
+    font-size:1.1rem;
+    font-weight:bold;
+    cursor:pointer;
+    box-shadow:0 0 15px rgba(255,79,129,.5);
+    transition:.3s;
+}
+
+#playBtn:hover{
+    transform:scale(1.05);
+}
+
+/* TABLETS */
+
+@media (max-width:768px){
+
+    body{
+        background-position:center top;
+        background-size:cover;
+    }
+
+    .container{
+        padding-top:140px;
+        padding-left:15px;
+        padding-right:15px;
+    }
+
+    .mensagem{
+        font-size:1rem;
+        padding:20px;
+    }
+
+    .galeria{
+        gap:15px;
+    }
+
+    .galeria img{
+        width:45%;
+        height:260px;
+    }
+}
+
+/* CELULARES */
+
+@media (max-width:480px){
+
+    .container{
+        padding-top:100px;
+    }
+
+    .galeria{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .galeria img{
+        width:90%;
+        max-width:350px;
+        height:300px;
+    }
+
+    .mensagem{
+        font-size:22px;
+        line-height:1.6;
+        padding:18px;
+    }
+    #playBtn{
+        width:90%;
+        max-width:350px;
+        padding:20px;
+        font-size:1.4rem;
+    }
+}
